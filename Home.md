@@ -1,6 +1,6 @@
 # Mod Organizer 2 - Plugin Python Proxy
 
-This repository contains the implementation of the proxy plugin for python language plugins in
+The [plugin_python](https://github.com/ModOrganizer2/modorganizer-plugin_python) repository contains the implementation of the proxy plugin for python language plugins in
 Mod Organizer 2.
 
 This Wiki is intended for MO2 developers, not plugin creators. If you are looking
